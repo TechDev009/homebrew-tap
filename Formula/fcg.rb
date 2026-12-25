@@ -1,26 +1,26 @@
 class Fcg < Formula
   desc "Worktree-aware code graph and universal trigram indexer with MCP server"
   homepage "https://github.com/TechDev009/fast-code-graph"
-  version "0.11.0"
+  version "0.14.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/TechDev009/fast-code-graph/releases/download/v0.11.0/fcg-aarch64-apple-darwin.tar.gz"
-      sha256 "2f28662ece0c61806fab70be4d84fa8dcc3f7ee562990c10edc977a54b7ce478"
+      url "https://github.com/TechDev009/fast-code-graph/releases/download/v0.14.0/fcg-aarch64-apple-darwin.tar.gz"
+      sha256 "1fb039bb91821dabf1c890061be2f4571f6203c888940da02dae034193b62ebf"
     else
-      url "https://github.com/TechDev009/fast-code-graph/releases/download/v0.11.0/fcg-x86_64-apple-darwin.tar.gz"
-      sha256 "ffc16ca166f224263996ca67ea7f68dbf52913d750e90aece4636a90f89c44e7"
+      url "https://github.com/TechDev009/fast-code-graph/releases/download/v0.14.0/fcg-x86_64-apple-darwin.tar.gz"
+      sha256 "73288169a10ccd886cf52329b2956f06b31eccf624d2af4d6beb712d809c48a0"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/TechDev009/fast-code-graph/releases/download/v0.11.0/fcg-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1f8e636d95488d7c9b5939d6a06c716d10b1db1dd7b939084b1e6d4a3f0846b5"
+      url "https://github.com/TechDev009/fast-code-graph/releases/download/v0.14.0/fcg-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1351c995a16c3ca54b6b53393f32ddb085c92c37b3ff58b6bec3fc1e139bbea1"
     else
-      url "https://github.com/TechDev009/fast-code-graph/releases/download/v0.11.0/fcg-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5a7583515b1051860f993ebd5224eecca55d8bd71fb9506c9805e3af95bbbe61"
+      url "https://github.com/TechDev009/fast-code-graph/releases/download/v0.14.0/fcg-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f80a1e62d1555b4b17d47337e5921bff590c54bc7bc2e2de17030a06edfb3825"
     end
   end
 
